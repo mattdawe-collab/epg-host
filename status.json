@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-25T16:07:45+00:00",
+ "channel_list": "last night's list (provider blocks automated access)",
+ "channel_list_date": null,
+ "stale_nights": 88,
+ "failing_nights": 0,
+ "channels": 3809,
+ "programmes": 380012,
+ "channels_with_upcoming": 3743,
+ "size_mb": 21.2,
+ "days_ahead": 8.0,
+ "counts": {
+  "queued": 3778,
+  "no_guide_auto": 1299,
+  "auto": 847,
+  "carried": 1658,
+  "station": 1304
+ },
+ "score": {
+  "coverage": 0.502,
+  "fresh": 0.9827,
+  "accuracy": null,
+  "audited": 0,
+  "headline": 0.4933,
+  "headline_basis": "unaudited",
+  "flagged": 0,
+  "flag_examples": {}
+ },
+ "added_count": 0,
+ "added": [],
+ "removed_count": 0,
+ "removed": [],
+ "sources": {
+  "all_sources.xml.gz": "downloaded",
+  "us_locals.xml.gz": "downloaded",
+  "us_sports.xml.gz": "downloaded",
+  "epg_uk_pw.xml.gz": "downloaded",
+  "epg_uk_ripper.xml.gz": "downloaded",
+  "epg_canada_pw.xml.gz": "downloaded",
+  "globetv_canada1.xml.gz": "failed",
+  "globetv_canada2.xml.gz": "failed",
+  "globetv_canada3.xml.gz": "failed"
+ },
+ "source_updated": {
+  "all_sources.xml.gz": "2026-12-25T11:38:34+00:00",
+  "us_locals.xml.gz": "2026-12-25T11:39:00+00:00",
+  "us_sports.xml.gz": "2026-12-25T11:39:01+00:00",
+  "epg_uk_pw.xml.gz": "2026-12-25T00:08:00+00:00",
+  "epg_uk_ripper.xml.gz": "2026-12-25T11:38:52+00:00",
+  "epg_canada_pw.xml.gz": "2026-12-25T00:07:46+00:00",
+  "backup_plex_us.xml.gz": null,
+  "backup_us.xml.gz": "2026-12-25T16:07:47+00:00",
+  "backup_ca.xml.gz": "2026-12-25T16:05:11+00:00"
+ },
+ "backup": {
+  "sources": {
+   "backup_plex_us.xml.gz": "downloaded",
+   "backup_us.xml.gz": "downloaded",
+   "backup_uk.xml.gz": "failed",
+   "backup_ca.xml.gz": "downloaded"
+  },
+  "guide_ids_with_twin": 1452,
+  "channels_filled": 13
+ },
+ "skipped_duplicate_programmes": 96573,
+ "skipped_out_of_window_programmes": 61828,
+ "elapsed_minutes": 2.9
+}
